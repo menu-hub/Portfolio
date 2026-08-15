@@ -51,7 +51,13 @@ export const portfolioData = {
       description: 'Desktop application for managing pet shop inventory, sales tracking, and supplier management with automated reporting.',
       tags: ['Java', 'MySQL', 'Swing'],
       github: '#'
-    }
+    },
+   {
+  title: 'BookSwap',
+  description: 'BookSwap is a mobile application designed to help users buy, sell, exchange, and discover books in an easy and convenient way. The application allows users to create accounts, list books, browse available books, view book details, and communicate with other users for book exchanges. Firebase is used for authentication, database management, and storing application data.',
+  tags: ['Java','Android Studio','Firebase Authentication','Firebase Realtime Database/Firestore','Firebase Storage','XML','Git & GitHub'], // Technologies used
+  github: 'https://github.com/your-username/repo-name' // Link to your code or '#' if none
+}
   ],
   skillCategories: [
     {
