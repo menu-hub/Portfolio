@@ -57,6 +57,12 @@ export const portfolioData = {
   description: 'BookSwap is a mobile application designed to help users buy, sell, exchange, and discover books in an easy and convenient way. The application allows users to create accounts, list books, browse available books, view book details, and communicate with other users for book exchanges. Firebase is used for authentication, database management, and storing application data.',
   tags: ['Java','Android Studio','Firebase Authentication','Firebase Realtime Database/Firestore','Firebase Storage','XML','Git & GitHub'], // Technologies used
   github: 'https://github.com/menu-hub/BookSwap-Book-Exchange-Mobile-Application' // Link to your code or '#' if none
+},
+{
+  title: 'LuxeVista Resort Mobile App',
+  description: 'A native Android application designed to provide users with a convenient resort experience, including browsing resort services, viewing details, and managing bookings. Built to deliver a simple and user-friendly interface.',
+  tags: ['Java, Android Studio, Firebase, XML'], // Technologies used
+  github: 'https://github.com/menu-hub/' // Link to your code or '#' if none
 }
   ],
   skillCategories: [
